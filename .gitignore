@@ -1,0 +1,69 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.swp
+
+# Local datasets and downloads
+data/
+datasets/
+downloads/
+
+# Checkpoints, pretrained weights, and model artifacts
+ckpt/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.npz
+*.npy
+
+# Experiment outputs and logs
+runs/
+results/
+outputs/
+output/
+final/
+finalOct25/
+finalOct27/
+after-rebuttal/
+exp/
+reproduce/
+rebuttal/
+sup/
+visualize/
+*.log
+*.nohup
+*.pid
+
+# Archives and packaged artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# Local reports and temporary files
+_scan_report.txt
+*.bak_*
+.DS_Store
+
+# Scratch files
+model/Untitled
+# Dataset indexes and experiment records
+dataset/metadata/
+scripts/ablation/
+external_methods/
+tools/
+pic/results.png
+collect_results.py
+package_*.py
+run_*ablation*.sh
+run_*experiment*.sh
+run_*remaining*.sh
+run_*seven*.sh
+cvpr_*.sh
